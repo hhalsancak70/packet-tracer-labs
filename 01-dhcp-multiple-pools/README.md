@@ -22,6 +22,7 @@ One Cisco router acts as the **DHCP server for three separate LANs**. Each LAN h
 | [`dhcp-multiple-pools.pkt`](dhcp-multiple-pools.pkt) | The Packet Tracer lab (opens in PT 9.0+) |
 | [`configs/DHCP-SERVER.cfg`](configs/DHCP-SERVER.cfg) | Commented commands to rebuild the router from scratch |
 | [`configs/DHCP-SERVER_running-config.txt`](configs/DHCP-SERVER_running-config.txt) | `show running-config` exported from the lab |
+| [`configs/Switch-LAN1.cfg`](configs/Switch-LAN1.cfg) … [`Switch-LAN3.cfg`](configs/Switch-LAN3.cfg) | Switch configs (hostname) |
 | [`topology.svg`](topology.svg) | Topology diagram |
 | [`images/`](images/) | Verification screenshots (DHCP bindings, `ipconfig`, ping) |
 
@@ -30,16 +31,16 @@ One Cisco router acts as the **DHCP server for three separate LANs**. Each LAN h
 | Device | Model | Role |
 | --- | --- | --- |
 | DHCP-SERVER | Router-PT | Default gateway for all 3 LANs + DHCP server |
-| Switch0 / Switch1 / Switch2 | Catalyst 2960-24TT | Access switch for LAN1 / LAN2 / LAN3 (default config) |
+| Switch-LAN1 / Switch-LAN2 / Switch-LAN3 | Catalyst 2960-24TT | Access switch for LAN1 / LAN2 / LAN3 (hostname only, default config) |
 | PC0 – PC5 | PC-PT | DHCP clients, two per LAN |
 
 ## Cabling
 
 | Router port | Connects to | PCs on that switch |
 | --- | --- | --- |
-| Gi2/0 | Switch0 Gi0/1 | PC0 (Fa0/1), PC1 (Fa0/2) |
-| Gi3/0 | Switch1 Gi0/1 | PC2 (Fa0/1), PC3 (Fa0/2) |
-| Gi4/0 | Switch2 Gi0/1 | PC4 (Fa0/1), PC5 (Fa0/2) |
+| Gi2/0 | Switch-LAN1 Gi0/1 | PC0 (Fa0/1), PC1 (Fa0/2) |
+| Gi3/0 | Switch-LAN2 Gi0/1 | PC2 (Fa0/1), PC3 (Fa0/2) |
+| Gi4/0 | Switch-LAN3 Gi0/1 | PC4 (Fa0/1), PC5 (Fa0/2) |
 
 ## Addressing plan
 
@@ -99,7 +100,7 @@ ip dhcp pool LAN1
 ```
 
 **PCs:** *Desktop → IP Configuration → DHCP*.
-**Switches:** no configuration needed. They forward the DHCP broadcasts inside their LAN.
+**Switches:** only a hostname (`Switch-LAN1`, `Switch-LAN2`, `Switch-LAN3`). With the default config they forward the DHCP broadcasts inside their LAN.
 
 ## Verification
 
