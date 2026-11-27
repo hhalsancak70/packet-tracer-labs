@@ -1,0 +1,44 @@
+# Packet Tracer Labs
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
+![CCNA](https://img.shields.io/badge/track-CCNA_200--301-005073)
+![Labs](https://img.shields.io/badge/labs-1-2ea44f)
+
+Hands-on Cisco networking labs I build in **Cisco Packet Tracer** while preparing for the **CCNA 200-301**.
+
+Every lab is self-contained and documented the same way:
+
+- a working **`.pkt` file** you can open and test,
+- a **topology diagram** and an **addressing plan**,
+- **device configs** as plain text (readable on GitHub, no Packet Tracer needed),
+- **verification** commands with expected results,
+- **troubleshooting notes**: what broke and how I fixed it.
+
+## Labs
+
+| # | Lab | Topics | CCNA domain |
+| --- | --- | --- | --- |
+| 01 | [DHCP Server with Multiple Pools](01-dhcp-multiple-pools/) | IOS DHCP server, 3 pools, excluded addresses, DNS/domain options, inter-LAN reachability | 4.0 IP Services |
+
+## How to use a lab
+
+1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer). It's free with a Cisco Networking Academy account.
+2. Open the lab folder and read its `README.md`.
+3. Open the `.pkt` file to explore the finished lab, **or** start from an empty topology and rebuild it with the files in `configs/`.
+
+## Repository layout
+
+```
+packet-tracer-labs/
+├── 01-dhcp-multiple-pools/
+│   ├── README.md          # goal, topology, addressing, config, verification, troubleshooting
+│   ├── topology.svg       # diagram
+│   ├── *.pkt              # Packet Tracer file
+│   └── configs/           # per-device configs (.cfg = commented rebuild script, .txt = show run)
+└── templates/
+    └── LAB_TEMPLATE.md    # skeleton used for every new lab
+```
+
+## License
+
+[MIT](LICENSE). Feel free to use these labs for your own study.
