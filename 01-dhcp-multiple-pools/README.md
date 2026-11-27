@@ -23,6 +23,7 @@ One Cisco router acts as the **DHCP server for three separate LANs**. Each LAN h
 | [`configs/DHCP-SERVER.cfg`](configs/DHCP-SERVER.cfg) | Commented commands to rebuild the router from scratch |
 | [`configs/DHCP-SERVER_running-config.txt`](configs/DHCP-SERVER_running-config.txt) | `show running-config` exported from the lab |
 | [`topology.svg`](topology.svg) | Topology diagram |
+| [`images/`](images/) | Verification screenshots (DHCP bindings, `ipconfig`, ping) |
 
 ## Devices
 
@@ -112,6 +113,29 @@ ip dhcp pool LAN1
 | 6 | PC0 | `ping <PC5's IP>` | Replies across LANs (LAN1 → LAN3 via the router) |
 
 PCs in different LANs can reach each other because all three subnets are **directly connected** to the same router. No static routes or routing protocol are needed.
+
+### Results
+
+**All 6 PCs got a lease from the correct pool.** Every PC received the first free address after its LAN's excluded block (`.31`, `.41`, `.51`), so the exclusions work as intended.
+
+![show ip dhcp binding](images/show-ip-dhcp-binding.png)
+
+| PC | MAC address | Leased IP | Pool |
+| --- | --- | --- | --- |
+| PC0 | 0060.5C55.5384 | 192.168.1.31 | LAN1 |
+| PC1 | 0001.425A.36BD | 192.168.1.32 | LAN1 |
+| PC2 | 0090.2B86.6B39 | 192.168.2.41 | LAN2 |
+| PC3 | 000C.CFC7.706E | 192.168.2.42 | LAN2 |
+| PC4 | 0005.5EBB.3E89 | 192.168.3.51 | LAN3 |
+| PC5 | 0001.C9B9.83B6 | 192.168.3.52 | LAN3 |
+
+**PC1 received the full set of options:** IP `192.168.1.32/24`, gateway `192.168.1.254` and DNS suffix `cisco.local`.
+
+![PC1 ipconfig](images/pc1-ipconfig.png)
+
+**Inter-LAN reachability:** a LAN1 host pings PC2 (LAN2) and PC4 (LAN3) with 0% loss. `TTL=127` (128 − 1) shows each reply crossed exactly one router hop.
+
+![Ping from LAN1 to LAN2 and LAN3](images/ping-lan1-to-lan2-lan3.png)
 
 ## Troubleshooting notes
 
