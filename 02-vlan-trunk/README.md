@@ -67,7 +67,7 @@ Identical on both switches.
 | PC-HR-02 | Fa0 | 192.168.20.12/24 | 20 |
 | PC-IT-02 | Fa0 | 192.168.30.12/24 | 30 |
 
-The PCs already point to `.1` as their default gateway. Nothing owns that address yet; Lab 03 adds the routing.
+The PCs already point to `.1` as their default gateway. Nothing owns that address yet; [Lab 03](../03-inter-vlan-routing/) adds the routing.
 
 ## Configuration
 
@@ -152,7 +152,7 @@ The 2960 only supports 802.1Q, so no `switchport trunk encapsulation` command is
 
 ## Next steps
 
-- [ ] Route between the VLANs: router port per VLAN, Router-on-a-Stick and a Layer 3 switch (Lab 03).
+- [x] Route between the VLANs: router port per VLAN, Router-on-a-Stick and a Layer 3 switch ([Lab 03](../03-inter-vlan-routing/)).
 - [ ] Add port security to the access ports.
 - [ ] Pick the STP root bridge on purpose instead of leaving it to the lowest MAC.
 - [ ] Replace manual VLAN creation with VTP (and learn why many networks keep it off).

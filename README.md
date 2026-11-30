@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/track-CCNA_200--301-005073)
-![Labs](https://img.shields.io/badge/labs-2-2ea44f)
+![Labs](https://img.shields.io/badge/labs-3-2ea44f)
 
 Hands-on Cisco networking labs I build in **Cisco Packet Tracer** while preparing for the **CCNA 200-301**.
 
@@ -20,6 +20,7 @@ Every lab is self-contained and documented the same way:
 | --- | --- | --- | --- |
 | 01 | [DHCP Server with Multiple Pools](01-dhcp-multiple-pools/) | IOS DHCP server, 3 pools, excluded addresses, DNS/domain options, inter-LAN reachability | 4.0 IP Services |
 | 02 | [VLANs and 802.1Q Trunk](02-vlan-trunk/) | VLANs across two switches, static trunk, native VLAN, allowed list, DTP off, management SVI, parking VLAN | 2.0 Network Access |
+| 03 | [Inter-VLAN Routing: Three Ways](03-inter-vlan-routing/) | Router port per VLAN, router-on-a-stick (802.1Q subinterfaces), Layer 3 switch (SVIs, `ip routing`), side-by-side comparison | 2.0 Network Access |
 
 ## How to use a lab
 
