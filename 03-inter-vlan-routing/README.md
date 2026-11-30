@@ -179,7 +179,7 @@ A few details that are easy to miss:
 
 ## Next steps
 
-- [ ] Static routes between sites (Lab 04).
+- [x] Static routes between sites ([Lab 04](../04-static-routing/)).
 - [ ] Two Layer 3 switches with HSRP so the gateway survives a failure.
 - [ ] Lock down the trunks the way Lab 02 did: native VLAN, allowed list, DTP off.
 - [ ] Add a DHCP server and `ip helper-address` on the gateways (ties back to Lab 01).
