@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <g id="pc">
+      <rect x="-22" y="-20" width="44" height="30" rx="3" fill="#e8eef5" stroke="#3b5068" stroke-width="2"/>
+      <rect x="-16" y="-14" width="32" height="18" rx="1" fill="#9fc3e6"/>
+      <rect x="-5" y="10" width="10" height="6" fill="#3b5068"/>
+      <rect x="-16" y="16" width="32" height="4" rx="2" fill="#3b5068"/>
+    </g>
+    <g id="sw">
+      <rect x="-40" y="-16" width="80" height="32" rx="5" fill="#2f6f9f" stroke="#1d4a6b" stroke-width="2"/>
+      <path d="M-24 -5 h34 l-6 -5 M24 5 h-34 l6 5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="520" rx="14" fill="#ffffff"/>
+
+  <!-- VLAN bands: each VLAN spans both switches -->
+  <rect x="30" y="210" width="900" height="80" rx="10" fill="#e8f0fd" stroke="#2f6fd6" stroke-width="1.5"/>
+  <rect x="30" y="300" width="900" height="80" rx="10" fill="#fff6dc" stroke="#c98a06" stroke-width="1.5"/>
+  <rect x="30" y="390" width="900" height="80" rx="10" fill="#e6f5ec" stroke="#2a9356" stroke-width="1.5"/>
+  <g font-size="13" font-weight="700">
+    <text x="46" y="232" fill="#1f4fa3">VLAN 10 · SALES</text>
+    <text x="46" y="322" fill="#8a6500">VLAN 20 · HR</text>
+    <text x="46" y="412" fill="#1f6e40">VLAN 30 · IT</text>
+  </g>
+  <g font-size="11.5">
+    <text x="46" y="249" fill="#1f4fa3">192.168.10.0/24</text>
+    <text x="46" y="339" fill="#8a6500">192.168.20.0/24</text>
+    <text x="46" y="429" fill="#1f6e40">192.168.30.0/24</text>
+  </g>
+
+  <!-- access links -->
+  <g stroke-width="2.5" fill="none">
+    <path d="M300 136 V250" stroke="#2f6fd6"/>
+    <path d="M300 136 L240 340" stroke="#c98a06"/>
+    <path d="M300 136 L180 430" stroke="#2a9356"/>
+    <path d="M660 136 V250" stroke="#2f6fd6"/>
+    <path d="M660 136 L720 340" stroke="#c98a06"/>
+    <path d="M660 136 L780 430" stroke="#2a9356"/>
+  </g>
+
+  <!-- trunk -->
+  <line x1="340" y1="120" x2="620" y2="120" stroke="#0a7681" stroke-width="5"/>
+  <text x="480" y="104" text-anchor="middle" font-size="14" font-weight="700" fill="#0a7681">802.1Q trunk</text>
+  <text x="480" y="146" text-anchor="middle" font-size="11.5" fill="#55606c">native 999 · allowed 10,20,30,99 · DTP off</text>
+  <text x="348" y="112" font-size="11" fill="#55606c">Gi0/1</text>
+  <text x="612" y="112" text-anchor="end" font-size="11" fill="#55606c">Gi0/1</text>
+
+  <!-- switches -->
+  <use href="#sw" x="300" y="120"/>
+  <use href="#sw" x="660" y="120"/>
+  <g text-anchor="middle">
+    <text x="300" y="44" font-size="16" font-weight="700" fill="#1f2a36">SW1</text>
+    <text x="660" y="44" font-size="16" font-weight="700" fill="#1f2a36">SW2</text>
+    <text x="300" y="62" font-size="11" fill="#55606c">2960-24TT</text>
+    <text x="660" y="62" font-size="11" fill="#55606c">2960-24TT</text>
+    <text x="300" y="82" font-size="11.5" fill="#6b3fb0">MGMT VLAN 99 · 192.168.99.11</text>
+    <text x="660" y="82" font-size="11.5" fill="#6b3fb0">MGMT VLAN 99 · 192.168.99.12</text>
+  </g>
+
+  <!-- PCs: left = SW1, right = SW2 -->
+  <use href="#pc" x="300" y="266"/><use href="#pc" x="660" y="266"/>
+  <use href="#pc" x="240" y="356"/><use href="#pc" x="720" y="356"/>
+  <use href="#pc" x="180" y="446"/><use href="#pc" x="780" y="446"/>
+  <g font-size="11.5" fill="#1f2a36">
+    <text x="330" y="262" font-weight="600">PC-SALES-01</text><text x="330" y="277" fill="#55606c">.10.11 · Fa0/1</text>
+    <text x="630" y="262" font-weight="600" text-anchor="end">PC-SALES-02</text><text x="630" y="277" fill="#55606c" text-anchor="end">.10.12 · Fa0/1</text>
+    <text x="270" y="352" font-weight="600">PC-HR-01</text><text x="270" y="367" fill="#55606c">.20.11 · Fa0/2</text>
+    <text x="690" y="352" font-weight="600" text-anchor="end">PC-HR-02</text><text x="690" y="367" fill="#55606c" text-anchor="end">.20.12 · Fa0/2</text>
+    <text x="210" y="442" font-weight="600">PC-IT-01</text><text x="210" y="457" fill="#55606c">.30.11 · Fa0/3</text>
+    <text x="750" y="442" font-weight="600" text-anchor="end">PC-IT-02</text><text x="750" y="457" fill="#55606c" text-anchor="end">.30.12 · Fa0/3</text>
+  </g>
+
+  <text x="480" y="504" text-anchor="middle" font-size="11" fill="#7a848f">Unused ports (Fa0/4–24, Gi0/2) parked in VLAN 666 and shut down · native VLAN 999 has no hosts · Cisco Packet Tracer 9.0</text>
+</svg>
