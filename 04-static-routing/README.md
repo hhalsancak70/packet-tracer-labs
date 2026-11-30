@@ -174,4 +174,4 @@ ip route 192.168.0.0 255.255.252.0 203.0.113.2
 - [ ] Replace the static routes with single-area OSPF and compare the routing tables.
 - [ ] Add NAT on R2 so the private LANs reach the "internet" the way they would for real.
 - [ ] Use IP SLA tracking so the floating route reacts to failures that aren't on a directly connected link.
-- [ ] Run the same topology on IPv6 (Lab 05).
+- [x] Routing on IPv6 ([Lab 05](../05-ipv6/)).
