@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 730" width="960" height="730" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <g id="pc">
+      <rect x="-22" y="-20" width="44" height="30" rx="3" fill="#e8eef5" stroke="#3b5068" stroke-width="2"/>
+      <rect x="-16" y="-14" width="32" height="18" rx="1" fill="#9fc3e6"/>
+      <rect x="-5" y="10" width="10" height="6" fill="#3b5068"/>
+      <rect x="-16" y="16" width="32" height="4" rx="2" fill="#3b5068"/>
+    </g>
+    <g id="sw">
+      <rect x="-40" y="-16" width="80" height="32" rx="5" fill="#2f6f9f" stroke="#1d4a6b" stroke-width="2"/>
+      <path d="M-24 -5 h34 l-6 -5 M24 5 h-34 l6 5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="l3">
+      <rect x="-44" y="-18" width="88" height="36" rx="5" fill="#1d4a6b" stroke="#12324a" stroke-width="2"/>
+      <rect x="-40" y="-14" width="80" height="28" rx="4" fill="none" stroke="#9fc3e6" stroke-width="1.2"/>
+      <path d="M-24 -5 h34 l-6 -5 M24 5 h-34 l6 5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="rt">
+      <ellipse cx="0" cy="6" rx="38" ry="12" fill="#1d4a6b"/>
+      <rect x="-38" y="-10" width="76" height="16" fill="#2f6f9f"/>
+      <ellipse cx="0" cy="-10" rx="38" ry="12" fill="#3f84b8" stroke="#1d4a6b" stroke-width="2"/>
+      <path d="M-14 -10 h28 M0 -18 v16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <g id="ph">
+      <rect x="-18" y="-13" width="36" height="26" rx="4" fill="#fbe9f1" stroke="#c0367a" stroke-width="2"/>
+      <rect x="-14" y="-9" width="8" height="18" rx="3" fill="#c0367a"/>
+      <rect x="-2" y="-8" width="16" height="8" rx="1" fill="#f3b6d1"/>
+      <path d="M-1 4 h3 M5 4 h3 M11 4 h2" stroke="#c0367a" stroke-width="2"/>
+    </g>
+    <g id="srv">
+      <rect x="-18" y="-28" width="36" height="56" rx="3" fill="#e8eef5" stroke="#3b5068" stroke-width="2"/>
+      <path d="M-12 -16 h24 M-12 -6 h24 M-12 4 h24" stroke="#3b5068" stroke-width="2"/>
+      <circle cx="8" cy="16" r="3" fill="#2a9356"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="730" rx="14" fill="#ffffff"/>
+
+  <!-- internet cloud behind ISP -->
+  <path d="M410 74 a30 30 0 0 1 44 -26 a38 38 0 0 1 64 4 a28 28 0 0 1 38 26 a24 24 0 0 1 -8 46 h-132 a26 26 0 0 1 -6 -50 z" fill="#eef4fb" stroke="#c9d3df" stroke-width="1.5"/>
+
+  <!-- SERVERS band -->
+  <rect x="650" y="300" width="250" height="240" rx="12" fill="#eef2f4" stroke="#4d6b7a" stroke-width="1.5"/>
+  <text x="666" y="514" font-size="13" font-weight="700" fill="#4d6b7a">SERVERS · VLAN 50</text>
+  <text x="666" y="530" font-size="11" fill="#4d6b7a">10.50.3.112/29 · gateway R-DC .113</text>
+
+  <!-- access band -->
+  <rect x="24" y="452" width="590" height="264" rx="12" fill="#f6f8fb" stroke="#c9d3df" stroke-width="1.5"/>
+
+  <!-- links -->
+  <g stroke="#3b5068" stroke-width="3" fill="none">
+    <path d="M480 112 V218"/>
+    <path d="M518 232 H722"/>
+    <path d="M760 246 V334"/>
+    <path d="M760 366 V432"/>
+    <path d="M455 246 L326 332"/>
+  </g>
+  <g stroke="#2f6f9f" stroke-width="3" fill="none">
+    <path d="M280 368 L180 454"/>
+    <path d="M320 368 L420 454"/>
+  </g>
+  <g stroke="#3b5068" stroke-width="2" fill="none">
+    <path d="M160 486 L70 552"/>
+    <path d="M70 583 V628"/>
+    <path d="M160 486 L160 552"/>
+    <path d="M160 583 V628"/>
+    <path d="M160 486 L250 552"/>
+    <path d="M250 583 V628"/>
+    <path d="M440 486 L350 552"/>
+    <path d="M350 583 V628"/>
+    <path d="M440 486 L440 552"/>
+    <path d="M440 583 V628"/>
+    <path d="M440 486 L530 552"/>
+    <path d="M530 583 V628"/>
+  </g>
+
+  <!-- devices -->
+  <use href="#rt" x="480" y="100"/>
+  <use href="#rt" x="480" y="232"/>
+  <use href="#rt" x="760" y="232"/>
+  <use href="#sw" x="760" y="350"/>
+  <use href="#srv" x="760" y="460"/>
+  <use href="#l3" x="300" y="350"/>
+  <use href="#sw" x="160" y="470"/>
+  <use href="#sw" x="440" y="470"/>
+  <use href="#ph" x="70" y="566"/>
+  <use href="#pc" x="70" y="648"/>
+  <use href="#ph" x="160" y="566"/>
+  <use href="#pc" x="160" y="648"/>
+  <use href="#ph" x="250" y="566"/>
+  <use href="#pc" x="250" y="648"/>
+  <use href="#ph" x="350" y="566"/>
+  <use href="#pc" x="350" y="648"/>
+  <use href="#ph" x="440" y="566"/>
+  <use href="#pc" x="440" y="648"/>
+  <use href="#ph" x="530" y="566"/>
+  <use href="#pc" x="530" y="648"/>
+
+  <!-- device names -->
+  <g font-size="14" font-weight="700" fill="#1f2a36">
+    <text x="530" y="96">ISP</text>
+    <text x="430" y="228" text-anchor="end">R-HQ</text>
+    <text x="810" y="228">R-DC</text>
+    <text x="810" y="346">SW-DC</text>
+    <text x="790" y="456">DHCP-SRV</text>
+    <text x="242" y="346" text-anchor="end">CORE</text>
+    <text x="112" y="468" text-anchor="end">ACC1</text>
+    <text x="392" y="468" text-anchor="end">ACC2</text>
+  </g>
+  <g font-size="11" fill="#55606c">
+    <text x="530" y="112">Lo0 1.1.1.1/32 · "internet"</text>
+    <text x="810" y="244">2911</text>
+    <text x="810" y="362">2960 · VLAN 50</text>
+    <text x="790" y="472">Server-PT</text>
+    <text x="790" y="486" fill="#1f2a36" font-weight="600">10.50.3.114 (static)</text>
+    <text x="242" y="362" text-anchor="end">3560 · SVIs · ip routing</text>
+    <text x="242" y="376" text-anchor="end">ip helper-address → .114</text>
+    <text x="112" y="483" text-anchor="end" fill="#6b5bb5">MGMT .98</text>
+    <text x="392" y="483" text-anchor="end" fill="#6b5bb5">MGMT .99</text>
+  </g>
+
+  <!-- port labels and link subnets -->
+  <g font-size="11" fill="#55606c">
+    <text x="488" y="134">Gi0/0 .2</text>
+    <text x="488" y="203">Gi0/0 .1</text>
+    <text x="492" y="174" font-weight="600" fill="#1f2a36">203.0.113.0/30</text>
+    <text x="526" y="224">Gi0/2 .1</text>
+    <text x="714" y="224" text-anchor="end">Gi0/0 .2</text>
+    <text x="620" y="254" text-anchor="middle" font-weight="600" fill="#1f2a36">LINK-DC · 10.50.5.0/30</text>
+    <text x="768" y="266">Gi0/1 .113</text>
+    <text x="768" y="328">Gi0/1</text>
+    <text x="768" y="386">Fa0/1</text>
+    <text x="438" y="264">Gi0/1 .1</text>
+    <text x="350" y="326">Gi0/1 .2</text>
+    <text x="398" y="296" font-weight="600" fill="#1f2a36">LINK-CORE · 10.50.4.0/30</text>
+    <text x="398" y="310">routed port (no switchport)</text>
+    <text x="244" y="392" text-anchor="end">Fa0/1</text>
+    <text x="356" y="392">Fa0/2</text>
+    <text x="200" y="444">Gi0/1</text>
+    <text x="398" y="444" text-anchor="end">Gi0/1</text>
+    <text x="300" y="420" text-anchor="middle" fill="#2f6f9f" font-weight="600">802.1Q trunks</text>
+    <text x="300" y="434" text-anchor="middle" fill="#2f6f9f">native 999 · 10,20,30,99,150</text>
+  </g>
+
+  <g font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#f6f8fb" stroke-width="5" stroke-linejoin="round">
+    <text x="70" y="597" font-weight="600" fill="#1f2a36">PH-ENG-01</text>
+    <text x="70" y="610" fill="#2f6fd6">Fa0/1 · VLAN 10</text>
+    <text x="70" y="686" font-weight="600" fill="#1f2a36">PC-ENG-01</text>
+    <text x="160" y="597" font-weight="600" fill="#1f2a36">PH-FIN-01</text>
+    <text x="160" y="610" fill="#2a9356">Fa0/2 · VLAN 20</text>
+    <text x="160" y="686" font-weight="600" fill="#1f2a36">PC-FIN-01</text>
+    <text x="250" y="597" font-weight="600" fill="#1f2a36">PH-HR-01</text>
+    <text x="250" y="610" fill="#c0571b">Fa0/3 · VLAN 30</text>
+    <text x="250" y="686" font-weight="600" fill="#1f2a36">PC-HR-01</text>
+    <text x="350" y="597" font-weight="600" fill="#1f2a36">PH-ENG-02</text>
+    <text x="350" y="610" fill="#2f6fd6">Fa0/1 · VLAN 10</text>
+    <text x="350" y="686" font-weight="600" fill="#1f2a36">PC-ENG-02</text>
+    <text x="440" y="597" font-weight="600" fill="#1f2a36">PH-FIN-02</text>
+    <text x="440" y="610" fill="#2a9356">Fa0/2 · VLAN 20</text>
+    <text x="440" y="686" font-weight="600" fill="#1f2a36">PC-FIN-02</text>
+    <text x="530" y="597" font-weight="600" fill="#1f2a36">PH-HR-02</text>
+    <text x="530" y="610" fill="#c0571b">Fa0/3 · VLAN 30</text>
+    <text x="530" y="686" font-weight="600" fill="#1f2a36">PC-HR-02</text>
+  </g>
+  <text x="319" y="706" text-anchor="middle" font-size="11" fill="#55606c">Phone → voice VLAN 150 (tagged) · PC behind the phone → data VLAN (untagged) · all by DHCP</text>
+
+  <!-- VLAN legend -->
+  <rect x="650" y="556" width="250" height="160" rx="12" fill="#ffffff" stroke="#c9d3df" stroke-width="1.5"/>
+  <text x="666" y="580" font-size="13" font-weight="700" fill="#1f2a36">VLANs · gateway on CORE</text>
+  <rect x="666" y="593" width="10" height="10" rx="2" fill="#c0367a"/>
+  <text x="684" y="602" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">150</tspan> VOICE</text>
+  <text x="884" y="602" font-size="11.5" fill="#55606c" text-anchor="end">10.50.0.0/23</text>
+  <rect x="666" y="611" width="10" height="10" rx="2" fill="#2f6fd6"/>
+  <text x="684" y="620" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">10</tspan> ENG</text>
+  <text x="884" y="620" font-size="11.5" fill="#55606c" text-anchor="end">10.50.2.0/24</text>
+  <rect x="666" y="629" width="10" height="10" rx="2" fill="#2a9356"/>
+  <text x="684" y="638" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">20</tspan> FIN</text>
+  <text x="884" y="638" font-size="11.5" fill="#55606c" text-anchor="end">10.50.3.0/26</text>
+  <rect x="666" y="647" width="10" height="10" rx="2" fill="#c0571b"/>
+  <text x="684" y="656" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">30</tspan> HR</text>
+  <text x="884" y="656" font-size="11.5" fill="#55606c" text-anchor="end">10.50.3.64/27</text>
+  <rect x="666" y="665" width="10" height="10" rx="2" fill="#6b5bb5"/>
+  <text x="684" y="674" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">99</tspan> MGMT</text>
+  <text x="884" y="674" font-size="11.5" fill="#55606c" text-anchor="end">10.50.3.96/28</text>
+  <rect x="666" y="683" width="10" height="10" rx="2" fill="#4d6b7a"/>
+  <text x="684" y="692" font-size="11.5" fill="#1f2a36"><tspan font-weight="600">50</tspan> SERVERS</text>
+  <text x="884" y="692" font-size="11.5" fill="#55606c" text-anchor="end">10.50.3.112/29</text>
+</svg>

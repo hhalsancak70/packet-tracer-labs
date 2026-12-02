@@ -1,0 +1,52 @@
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R-HQ
+!
+ip cef
+no ipv6 cef
+!
+license udi pid CISCO2911/K9 sn FTX15244Q18-
+!
+spanning-tree mode pvst
+!
+interface GigabitEthernet0/0
+ description ## TO-ISP ##
+ ip address 203.0.113.1 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/1
+ description ## TO-CORE ##
+ ip address 10.50.4.1 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/2
+ description ## TO-R-DC ##
+ ip address 10.50.5.1 255.255.255.252
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+ip classless
+ip route 0.0.0.0 0.0.0.0 203.0.113.2 
+ip route 10.50.3.112 255.255.255.248 10.50.5.2 
+ip route 10.50.0.0 255.255.252.0 10.50.4.2 
+!
+ip flow-export version 9
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ login
+!
+end
