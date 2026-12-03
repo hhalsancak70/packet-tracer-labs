@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/track-CCNA_200--301-005073)
-![Labs](https://img.shields.io/badge/labs-6-2ea44f)
+![Labs](https://img.shields.io/badge/labs-7-2ea44f)
 
 Hands-on Cisco networking labs I build in **Cisco Packet Tracer** while preparing for the **CCNA 200-301**.
 
@@ -24,6 +24,7 @@ Every lab is self-contained and documented the same way:
 | 04 | [Static Routing](04-static-routing/) | Network, default, host and floating static routes, fully specified route, summary route (/22), failover over a backup link | 3.0 IP Connectivity |
 | 05 | [IPv6: Addressing, SLAAC and Static Routes](05-ipv6/) | Global unicast + manual link-local, SLAAC/EUI-64, static hosts with link-local gateway, `::/0` via link-local + exit interface, global next hop | 1.0 Network Fundamentals · 3.0 IP Connectivity |
 | 06 | [Campus Network: VLSM, Voice VLAN and DHCP Relay](06-campus-network/) | VLSM plan for 8 segments, data + voice VLAN on one access port, Layer 3 core with a routed uplink, DHCP relay to a server in another subnet, default and summary static routes | 1.0 · 2.0 · 3.0 · 4.0 |
+| 07 | [Two-Site Enterprise: HQ + Branch with WAN Failover](07-hq-branch/) | Review lab built without notes: VLSM over three blocks, voice VLAN, L3 core + DHCP relay at HQ, router-on-a-stick + IOS DHCP + IPv6 SLAAC at the branch, per-site summary routes, WAN failover via default routes | 1.0 · 2.0 · 3.0 · 4.0 |
 
 ## How to use a lab
 
