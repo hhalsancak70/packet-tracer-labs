@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/track-CCNA_200--301-005073)
-![Labs](https://img.shields.io/badge/labs-7-2ea44f)
+![Labs](https://img.shields.io/badge/labs-8-2ea44f)
 
 Hands-on Cisco networking labs I build in **Cisco Packet Tracer** while preparing for the **CCNA 200-301**.
 
@@ -25,6 +25,7 @@ Every lab is self-contained and documented the same way:
 | 05 | [IPv6: Addressing, SLAAC and Static Routes](05-ipv6/) | Global unicast + manual link-local, SLAAC/EUI-64, static hosts with link-local gateway, `::/0` via link-local + exit interface, global next hop | 1.0 Network Fundamentals · 3.0 IP Connectivity |
 | 06 | [Campus Network: VLSM, Voice VLAN and DHCP Relay](06-campus-network/) | VLSM plan for 8 segments, data + voice VLAN on one access port, Layer 3 core with a routed uplink, DHCP relay to a server in another subnet, default and summary static routes | 1.0 · 2.0 · 3.0 · 4.0 |
 | 07 | [Two-Site Enterprise: HQ + Branch with WAN Failover](07-hq-branch/) | Review lab built without notes: VLSM over three blocks, voice VLAN, L3 core + DHCP relay at HQ, router-on-a-stick + IOS DHCP + IPv6 SLAAC at the branch, per-site summary routes, WAN failover via default routes | 1.0 · 2.0 · 3.0 · 4.0 |
+| 09 | [EtherChannel: LACP, PAgP and a Layer 3 Port-channel](09-etherchannel/) | STP blocking before/after, LACP active/passive and PAgP desirable/auto trunk bundles, routed Port-channel with locally significant group numbers, settings inherited by members, `src-dst-ip` load balancing | 2.0 Network Access |
 
 ## How to use a lab
 
