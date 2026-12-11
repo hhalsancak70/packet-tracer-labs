@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 830" width="1100" height="830" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+    <g id="pc">
+      <rect x="-22" y="-20" width="44" height="30" rx="3" fill="#e8eef5" stroke="#3b5068" stroke-width="2"/>
+      <rect x="-16" y="-14" width="32" height="18" rx="1" fill="#9fc3e6"/>
+      <rect x="-5" y="10" width="10" height="6" fill="#3b5068"/>
+      <rect x="-16" y="16" width="32" height="4" rx="2" fill="#3b5068"/>
+    </g>
+    <g id="sw">
+      <rect x="-40" y="-16" width="80" height="32" rx="5" fill="#2f6f9f" stroke="#1d4a6b" stroke-width="2"/>
+      <path d="M-24 -5 h34 l-6 -5 M24 5 h-34 l6 5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="l3">
+      <rect x="-44" y="-18" width="88" height="36" rx="5" fill="#1d4a6b" stroke="#12324a" stroke-width="2"/>
+      <rect x="-40" y="-14" width="80" height="28" rx="4" fill="none" stroke="#9fc3e6" stroke-width="1.2"/>
+      <path d="M-24 -5 h34 l-6 -5 M24 5 h-34 l6 5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="rt">
+      <ellipse cx="0" cy="6" rx="38" ry="12" fill="#1d4a6b"/>
+      <rect x="-38" y="-10" width="76" height="16" fill="#2f6f9f"/>
+      <ellipse cx="0" cy="-10" rx="38" ry="12" fill="#3f84b8" stroke="#1d4a6b" stroke-width="2"/>
+      <path d="M-14 -10 h28 M0 -18 v16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <g id="ph">
+      <rect x="-18" y="-13" width="36" height="26" rx="4" fill="#fbe9f1" stroke="#c0367a" stroke-width="2"/>
+      <rect x="-14" y="-9" width="8" height="18" rx="3" fill="#c0367a"/>
+      <rect x="-2" y="-8" width="16" height="8" rx="1" fill="#f3b6d1"/>
+      <path d="M-1 4 h3 M5 4 h3 M11 4 h2" stroke="#c0367a" stroke-width="2"/>
+    </g>
+    <g id="srv">
+      <rect x="-18" y="-28" width="36" height="56" rx="3" fill="#e8eef5" stroke="#3b5068" stroke-width="2"/>
+      <path d="M-12 -16 h24 M-12 -6 h24 M-12 4 h24" stroke="#3b5068" stroke-width="2"/>
+      <circle cx="8" cy="16" r="3" fill="#2a9356"/>
+    </g>
+  </defs>
+<rect width="1100" height="830" rx="14" fill="#ffffff"/>
+<rect x="20" y="20" width="620" height="216" rx="12" fill="#f4f8f5" stroke="#c9d3df" stroke-width="1.5"/>
+<text x="36" y="44" text-anchor="start" font-size="13" font-weight="700" fill="#1f2a36">INTERNET · 198.51.100.0/24 (ISP has no company routes)</text>
+<rect x="20" y="262" width="742" height="232" rx="12" fill="#f6f8fb" stroke="#c9d3df" stroke-width="1.5"/>
+<text x="36" y="286" text-anchor="start" font-size="13" font-weight="700" fill="#1f2a36">OSPF AREA 0</text>
+<rect x="792" y="262" width="288" height="548" rx="12" fill="#f3f1fa" stroke="#c9d3df" stroke-width="1.5"/>
+<text x="1066" y="286" text-anchor="end" font-size="13" font-weight="700" fill="#1f2a36">OSPF AREA 1 · DATA CENTER</text>
+<rect x="20" y="510" width="742" height="300" rx="12" fill="#fbf8f2" stroke="#c9d3df" stroke-width="1.5"/>
+<text x="746" y="534" text-anchor="end" font-size="13" font-weight="700" fill="#1f2a36">BUILDINGS · no OSPF on switches</text>
+<g stroke="#3b5068" stroke-width="2" fill="none" stroke-linecap="round"><path d="M338 108 L480 98"/><path d="M500 114 L470 160"/><path d="M540 114 L580 150"/></g>
+<use href="#rt" x="300" y="110"/>
+<use href="#sw" x="520" y="98"/>
+<use href="#pc" x="460" y="180"/>
+<use href="#srv" x="590" y="176"/>
+<text x="300" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a36">ISP</text>
+<text x="255" y="114" text-anchor="end" font-size="12" fill="#4d5b6a">Lo0 8.8.8.8</text>
+<text x="520" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a36">INET-SW</text>
+<text x="460" y="222" text-anchor="middle" font-size="12" fill="#4d5b6a">INET-PC .10</text>
+<text x="590" y="222" text-anchor="middle" font-size="12" fill="#4d5b6a">INET-WEB .20</text>
+<text x="310" y="160" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">203.0.113.0/30</text>
+<text x="310" y="176" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">ISP .1 · R-EDGE .2</text>
+<path d="M30 249 H750" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="560" y="240" width="100" height="18" fill="#ffffff"/>
+<text x="610" y="253" text-anchor="middle" font-size="11" font-weight="700" fill="#c0392b">NAT boundary</text>
+<g stroke="#4d6b7a" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M300 128 V292"/></g>
+<g stroke="#4d6b7a" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M338 306 H732"/></g>
+<g stroke="#3b5068" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M300 322 V372"/></g>
+<g stroke="#3b5068" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M280 404 L130 446"/><path d="M300 404 V446"/><path d="M320 404 L470 446"/></g>
+<use href="#rt" x="300" y="306"/>
+<use href="#sw" x="300" y="388"/>
+<use href="#rt" x="110" y="458"/>
+<use href="#rt" x="300" y="458"/>
+<use href="#rt" x="490" y="458"/>
+<text x="252" y="302" text-anchor="end" font-size="14" font-weight="700" fill="#1f2a36">R-EDGE</text>
+<text x="252" y="318" text-anchor="end" font-size="11" fill="#4d5b6a">pri 100</text>
+<rect x="146" y="212" width="149" height="20" rx="10" fill="#c0392b"/><text x="220" y="226" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">Gi0/0 · nat outside</text>
+<rect x="312" y="328" width="142" height="20" rx="10" fill="#2e8b57"/><text x="383" y="342" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">Gi0/1 · nat inside</text>
+<rect x="540" y="314" width="142" height="20" rx="10" fill="#2e8b57"/><text x="611" y="328" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">Gi0/2 · nat inside</text>
+<text x="540" y="298" text-anchor="middle" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">LINK-DC 172.16.255.0/30</text>
+<text x="248" y="392" text-anchor="end" font-size="14" font-weight="700" fill="#1f2a36">BB-SW</text>
+<text x="248" y="408" text-anchor="end" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.16.0.0/24</text>
+<text x="156" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">R-A</text>
+<text x="156" y="476" text-anchor="start" font-size="11" fill="#4d5b6a">.11 · pri 50</text>
+<text x="346" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">R-B</text>
+<text x="346" y="476" text-anchor="start" font-size="11" fill="#4d5b6a">.12 · pri 0</text>
+<text x="536" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">R-C</text>
+<text x="536" y="476" text-anchor="start" font-size="11" fill="#4d5b6a">.13 · pri 0</text>
+<use href="#rt" x="770" y="306"/>
+<text x="770" y="344" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a36">R-DC</text>
+<text x="770" y="360" text-anchor="middle" font-size="11" fill="#4d5b6a">ABR · .2</text>
+<g stroke="#3b5068" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M800 318 L905 378"/></g>
+<use href="#sw" x="935" y="392"/>
+<text x="985" y="388" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">DC-CORE</text>
+<text x="866" y="342" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">trunk 201–203</text>
+<g stroke="#6b4fa0" stroke-width="3" fill="none" stroke-linecap="round"><path d="M929 408 V494"/><path d="M941 408 V494"/></g>
+<text x="952" y="456" text-anchor="start" font-size="11.5" font-weight="700" fill="#6b4fa0">Po1 · LACP</text>
+<use href="#sw" x="935" y="510"/>
+<text x="985" y="506" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">DC-ACC</text>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M935 526 L850 586"/></g>
+<use href="#srv" x="850" y="616"/>
+<text x="850" y="664" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2a36">SRV-DHCP1</text>
+<text x="850" y="680" text-anchor="middle" font-size="10.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.30.1.10</text>
+<text x="850" y="695" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 201</text>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M935 526 L935 586"/></g>
+<use href="#srv" x="935" y="616"/>
+<text x="935" y="664" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2a36">SRV-DHCP2</text>
+<text x="935" y="680" text-anchor="middle" font-size="10.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.30.2.10</text>
+<text x="935" y="695" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 202</text>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M935 526 L1020 586"/></g>
+<use href="#srv" x="1020" y="616"/>
+<text x="1020" y="664" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1f2a36">SRV-WEB</text>
+<text x="1020" y="680" text-anchor="middle" font-size="10.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.30.3.10</text>
+<text x="1020" y="695" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 203</text>
+<text x="808" y="738" text-anchor="start" font-size="11" fill="#4d5b6a">SRV-DHCP1: STAFF + IT pools</text>
+<text x="808" y="755" text-anchor="start" font-size="11" fill="#4d5b6a">SRV-DHCP2: GUEST pools</text>
+<text x="808" y="772" text-anchor="start" font-size="11" fill="#4d5b6a">SRV-WEB: HTTP + DNS</text>
+<text x="808" y="789" text-anchor="start" font-size="11" fill="#4d5b6a">gateways: R-DC .1 subinterfaces</text>
+<g stroke="#3b5068" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M110 470 V550"/></g>
+<text x="120" y="505" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.16.11.0/30</text>
+<use href="#l3" x="110" y="568"/>
+<text x="160" y="573" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">L3-SW-A</text>
+<g stroke="#2f6f9f" stroke-width="3" fill="none" stroke-linecap="round"><path d="M300 470 V552"/></g>
+<text x="310" y="505" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">ROAS .10 .20</text>
+<use href="#sw" x="300" y="568"/>
+<text x="346" y="573" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">SW-B</text>
+<g stroke="#3b5068" stroke-width="2.5" fill="none" stroke-linecap="round"><path d="M485 470 L472 550"/></g>
+<text x="490" y="505" text-anchor="start" font-size="11.5" fill="#4d5b6a" font-family="Menlo, Consolas, monospace">172.16.13.0/30</text>
+<use href="#l3" x="470" y="568"/>
+<text x="470" y="604" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2a36">L3-SW-C</text>
+<g stroke="#b26a00" stroke-width="3" fill="none" stroke-linecap="round"><path d="M514 563 H600"/><path d="M514 573 H600"/></g>
+<text x="557" y="553" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b26a00">Po1 · PAgP</text>
+<use href="#sw" x="640" y="568"/>
+<text x="686" y="573" text-anchor="start" font-size="14" font-weight="700" fill="#1f2a36">ACC-C</text>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M110 584 L44 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M110 584 L114 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M110 584 L184 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M300 584 L255 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M300 584 L345 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M640 584 L595 652"/></g>
+<g stroke="#3b5068" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M640 584 L685 652"/></g>
+<use href="#pc" x="44" y="672"/>
+<text x="44" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">A-STAFF</text>
+<text x="44" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 10</text>
+<use href="#pc" x="114" y="672"/>
+<text x="114" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">A-GUEST</text>
+<text x="114" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 20</text>
+<use href="#pc" x="184" y="672"/>
+<text x="184" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">A-IT</text>
+<text x="184" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 30</text>
+<use href="#pc" x="255" y="672"/>
+<text x="255" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">B-STAFF</text>
+<text x="255" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 10</text>
+<use href="#pc" x="345" y="672"/>
+<text x="345" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">B-GUEST</text>
+<text x="345" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 20</text>
+<use href="#pc" x="595" y="672"/>
+<text x="595" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">C-STAFF</text>
+<text x="595" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 10</text>
+<use href="#pc" x="685" y="672"/>
+<text x="685" y="712" text-anchor="middle" font-size="11" font-weight="700" fill="#1f2a36">C-GUEST</text>
+<text x="685" y="727" text-anchor="middle" font-size="11" fill="#4d5b6a">VLAN 20</text>
+<text x="114" y="768" text-anchor="middle" font-size="12" font-weight="700" fill="#b26a00">A · 10.11.0.0/16</text>
+<text x="114" y="785" text-anchor="middle" font-size="11" fill="#4d5b6a">SVIs + static /16 → O E2</text>
+<text x="300" y="768" text-anchor="middle" font-size="12" font-weight="700" fill="#b26a00">B · 10.12.0.0/16</text>
+<text x="300" y="785" text-anchor="middle" font-size="11" fill="#4d5b6a">subinterfaces in OSPF → O</text>
+<text x="640" y="768" text-anchor="middle" font-size="12" font-weight="700" fill="#b26a00">C · 10.13.0.0/16</text>
+<text x="640" y="785" text-anchor="middle" font-size="11" fill="#4d5b6a">SVIs + static /16 → O E2</text>
+<rect x="660" y="20" width="420" height="216" rx="12" fill="#fbfbfd" stroke="#c9d3df" stroke-width="1.5"/>
+<text x="676" y="46" text-anchor="start" font-size="12.5" font-weight="700" fill="#1f2a36">Addressing</text>
+<text x="680" y="69" text-anchor="start" font-size="11.5" fill="#4d5b6a">Buildings 10.&lt;building&gt;.&lt;vlan&gt;.0/24, gateway .1 (A=11, B=12, C=13)</text>
+<text x="680" y="86" text-anchor="start" font-size="11.5" fill="#4d5b6a">VLAN 10 STAFF · 20 GUEST · 30 IT (A only) · native 999</text>
+<text x="680" y="103" text-anchor="start" font-size="11.5" fill="#4d5b6a">DHCP relay: STAFF/IT → 172.30.1.10, GUEST → 172.30.2.10</text>
+<text x="676" y="123" text-anchor="start" font-size="12.5" font-weight="700" fill="#c0392b">NAT on R-EDGE</text>
+<text x="680" y="146" text-anchor="start" font-size="11.5" fill="#4d5b6a">10.0.0.0/8 → 203.0.113.2 (PAT on Gi0/0)</text>
+<text x="680" y="163" text-anchor="start" font-size="11.5" fill="#4d5b6a">203.0.113.2:8080 → SRV-WEB 172.30.3.10:80</text>
+<text x="676" y="183" text-anchor="start" font-size="12.5" font-weight="700" fill="#2e8b57">ACLs</text>
+<text x="680" y="206" text-anchor="start" font-size="11.5" fill="#4d5b6a">GUEST-IN: every VLAN 20 gateway, in</text>
+<text x="680" y="223" text-anchor="start" font-size="11.5" fill="#4d5b6a">C-STAFF-WEB: L3-SW-C Vlan10, in · VTY-IT: R-EDGE vty</text>
+</svg>

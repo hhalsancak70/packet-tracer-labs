@@ -1,0 +1,115 @@
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname R-EDGE
+!
+!
+!
+enable secret 5 $1$mERr$RldxcCZEZsTFTETUyRaA50
+!
+!
+!
+!
+!
+!
+ip cef
+no ipv6 cef
+!
+!
+!
+username admin secret 5 $1$mERr$RldxcCZEZsTFTETUyRaA50
+!
+!
+license udi pid CISCO2911/K9 sn FTX1524YWR5-
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+ip ssh version 2
+no ip domain-lookup
+ip domain-name lab14.local
+!
+!
+spanning-tree mode pvst
+!
+!
+!
+!
+!
+!
+interface GigabitEthernet0/0
+ description ## TO-ISP ##
+ ip address 203.0.113.2 255.255.255.252
+ ip nat outside
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/1
+ description ## TO-BB ##
+ ip address 172.16.0.1 255.255.255.0
+ ip ospf priority 100
+ ip nat inside
+ duplex auto
+ speed auto
+!
+interface GigabitEthernet0/2
+ description ## TO--R-DC ##
+ ip address 172.16.255.1 255.255.255.252
+ ip nat inside
+ duplex auto
+ speed auto
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router ospf 1
+ router-id 1.1.1.1
+ log-adjacency-changes
+ network 172.16.0.0 0.0.0.255 area 0
+ network 172.16.255.0 0.0.0.3 area 0
+ default-information originate
+!
+ip nat inside source list FROM-LAN interface GigabitEthernet0/0 overload
+ip nat inside source static tcp 172.30.3.10 80 203.0.113.2 8080 
+ip classless
+ip route 0.0.0.0 0.0.0.0 203.0.113.1 
+!
+ip flow-export version 9
+!
+!
+ip access-list standard FROM-LAN
+ permit 10.0.0.0 0.255.255.255
+ip access-list standard VTY-IT
+ permit 10.11.30.0 0.0.0.255
+!
+!
+!
+!
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+ access-class VTY-IT in
+ login local
+ transport input ssh
+line vty 5 15
+ access-class VTY-IT in
+ login local
+ transport input ssh
+!
+!
+!
+end

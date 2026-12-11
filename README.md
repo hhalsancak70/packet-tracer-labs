@@ -2,7 +2,7 @@
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0-1BA0D7?logo=cisco&logoColor=white)
 ![CCNA](https://img.shields.io/badge/track-CCNA_200--301-005073)
-![Labs](https://img.shields.io/badge/labs-12-2ea44f)
+![Labs](https://img.shields.io/badge/labs-13-2ea44f)
 
 Hands-on Cisco networking labs I build in **Cisco Packet Tracer** while preparing for the **CCNA 200-301**.
 
@@ -30,6 +30,7 @@ Every lab is self-contained and documented the same way:
 | 11 | [Single-Area OSPF: DR/BDR, Cost and a Default Route](11-ospf/) | OSPFv2 area 0 with manual router IDs, `network` + wildcard vs `ip ospf` per interface, passive LAN ports, DR/BDR priority on a shared segment, point-to-point links, reference bandwidth 1000, cost-based backup path, `default-information originate` | 3.0 IP Connectivity |
 | 12 | [ACLs: Standard, Extended, Named and VTY Access Control](12-acl/) | Policy turned into four ACLs, standard ACL near the destination, extended near the source, VTY `access-class` for SSH, line order and match counters, in-place edit with sequence numbers, stateless return traffic | 5.0 Security Fundamentals |
 | 13 | [NAT and PAT: Static, Dynamic Pool, Overload and Port Forwarding](13-nat/) | Inside/outside marking, static NAT in both directions, static PAT (port forwarding), dynamic pool exhausted without `overload`, PAT on the outside interface, reading the four columns of the translation table, ISP with no private routes | 4.0 IP Services |
+| 14 | [Campus Capstone: OSPF Areas, DHCP Relay, NAT and Policy ACLs](14-campus-nat/) | Review lab: three differently built buildings, two-area OSPF with O / O IA / O E2 / O*E2 and DR priorities, DHCP relay to servers behind an ABR, PAgP and LACP trunks, PAT for 10.0.0.0/8 with port forwarding, guest and web-ban ACLs placed where the traffic is, SSH limited to the IT VLAN | 2.0 · 3.0 · 4.0 · 5.0 |
 
 ## How to use a lab
 
